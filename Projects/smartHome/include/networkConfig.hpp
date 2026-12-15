@@ -1,2 +1,0 @@
-#define HOME_WIFI_SSID "BuechseDerPandora"
-#define HOME_WIFI_PASS "85505796012028034369"
