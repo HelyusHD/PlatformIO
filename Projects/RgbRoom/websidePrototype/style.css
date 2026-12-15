@@ -1,0 +1,47 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: #eee;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+.card {
+  background: #1e1e1e;
+  padding: 24px;
+  border-radius: 12px;
+  width: 320px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.blink {
+  animation: blinkAnim 0.5s ease-in-out 1;
+}
+
+@keyframes blinkAnim {
+  0%   { background-color: inherit; }
+  50%  { background-color: rgb(87, 183, 39); }
+  100% { background-color: inherit; }
+}
+
+#colorPicker {
+  width: 60px;
+  height: 40px;
+  border: none;
+  padding: 0;
+  background: none;
+  cursor: pointer;
+}
+
+#colorHex {
+  margin-left: 10px;
+  font-family: monospace;
+}
